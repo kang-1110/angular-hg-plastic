@@ -1,0 +1,38 @@
+<div class="relative w-full h-[800px] overflow-hidden group bg-gray-900" (mouseenter)="stopSlider()"
+  (mouseleave)="startSlider()">
+  <!-- Slider Container -->
+  <div class="flex transition-transform duration-700 ease-in-out h-full w-full"
+    [style.transform]="'translateX(-' + (currentIndex * 100) + '%)'">
+
+    @for (image of images; track image) {
+    <div class="min-w-full h-full flex-shrink-0">
+      <img [src]="image" alt="Slider Image" class="w-full h-full object-fill">
+    </div>
+    }
+  </div>
+
+  <!-- Previous Button -->
+  <button (click)="prev()"
+    class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/60 text-white p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 focus:outline-none">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+    </svg>
+  </button>
+
+  <!-- Next Button -->
+  <button (click)="next()"
+    class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/60 text-white p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 focus:outline-none">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+
+  <!-- Indicators -->
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex space-x-3">
+    @for (image of images; track image; let i = $index) {
+    <button (click)="goTo(i)" class="h-3 rounded-full transition-all duration-300" [class.bg-white]="currentIndex === i"
+      [class.w-8]="currentIndex === i" [class.bg-white/50]="currentIndex !== i" [class.w-3]="currentIndex !== i">
+    </button>
+    }
+  </div>
+</div>

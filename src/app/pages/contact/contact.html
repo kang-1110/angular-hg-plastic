@@ -1,0 +1,57 @@
+<div class="w-full px-[60px] py-12">
+
+  <!-- Header -->
+  <div class="mb-10">
+    <h1 class="text-3xl font-bold text-gray-900 border-l-4 border-blue-600 pl-4">Liên Hệ</h1>
+    <p class="mt-2 text-gray-600">Đội ngũ tư vấn của chúng tôi luôn sẵn sàng hỗ trợ bạn.</p>
+  </div>
+
+  @if (isLoading) {
+  <!-- Skeleton -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    @for (item of [1,2,3]; track item) {
+    <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden animate-pulse">
+      <!-- Banner skeleton -->
+      <div class="h-24 bg-gray-200"></div>
+      <!-- Avatar skeleton -->
+      <div class="flex flex-col items-center pt-12 pb-5 px-5">
+        <div class="w-20 h-20 rounded-full bg-gray-200 -mt-16 mb-4 border-4 border-white"></div>
+        <div class="h-5 bg-gray-200 rounded w-3/5 mb-2"></div>
+        <div class="h-4 bg-gray-200 rounded-full w-2/5 mb-6"></div>
+        <div class="w-full border-t border-gray-100 mb-4"></div>
+        <div class="w-full space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-gray-200 flex-shrink-0"></div>
+            <div class="h-4 bg-gray-200 rounded w-2/3"></div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-gray-200 flex-shrink-0"></div>
+            <div class="h-4 bg-gray-200 rounded w-3/4"></div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <div class="w-7 h-7 rounded-lg bg-gray-200 flex-shrink-0"></div>
+            <div class="h-4 bg-gray-200 rounded w-4/5"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+
+  } @else {
+  <!-- Staff Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    @for (staff of staffList; track staff.email) {
+      <app-user-card
+        [name]="staff.name"
+        [gender]="staff.gender"
+        [position]="staff.position"
+        [phone]="staff.phone"
+        [email]="staff.email"
+        [avatarUrl]="staff.avatarUrl">
+      </app-user-card>
+    }
+  </div>
+  }
+
+</div>

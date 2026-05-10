@@ -1,0 +1,48 @@
+<div class="w-full px-[60px] py-12">
+
+  <!-- Header -->
+  <div class="mb-10">
+    <h1 class="text-3xl font-bold text-gray-900 border-l-4 border-blue-600 pl-4">Tin Tức</h1>
+    <p class="mt-2 text-gray-600">Cập nhật thông tin mới nhất về thị trường nhựa HDPE và ngành bao bì.</p>
+  </div>
+
+  @if (isLoading) {
+  <!-- Skeleton -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    @for (item of [1,2,3,4,5,6]; track item) {
+    <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden animate-pulse flex flex-col">
+      <!-- Thumbnail skeleton -->
+      <div class="w-full aspect-video bg-gray-200"></div>
+      <!-- Content skeleton -->
+      <div class="p-5 flex flex-col flex-grow">
+        <div class="h-3 bg-gray-200 rounded w-1/4 mb-3"></div>
+        <div class="h-5 bg-gray-200 rounded w-full mb-2"></div>
+        <div class="h-5 bg-gray-200 rounded w-4/5 mb-4"></div>
+        <div class="space-y-2 flex-grow">
+          <div class="h-3.5 bg-gray-200 rounded w-full"></div>
+          <div class="h-3.5 bg-gray-200 rounded w-full"></div>
+          <div class="h-3.5 bg-gray-200 rounded w-3/4"></div>
+        </div>
+        <div class="mt-4 h-4 bg-gray-200 rounded w-1/4"></div>
+      </div>
+    </div>
+    }
+  </div>
+
+  } @else {
+  <!-- News Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    @for (news of newsList; track news.link) {
+      <app-news-card
+        [title]="news.title"
+        [summary]="news.summary"
+        [link]="news.link"
+        [date]="news.date"
+        [tag]="news.tag"
+        [imageUrl]="news.imageUrl">
+      </app-news-card>
+    }
+  </div>
+  }
+
+</div>

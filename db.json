@@ -1,0 +1,235 @@
+{
+  "products": [
+    {
+      "id": "HG-01",
+      "name": "HG-01",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "39mm",
+      "capacity": "250ml",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/TBjcxYx4/HG-01-800x800.jpg",
+        "https://i.ibb.co/Fb0wfS7d/HG-01.jpg"
+      ]
+    },
+    {
+      "id": "HG-02",
+      "name": "HG-02",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "39mm",
+      "capacity": "500ml",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/ynLPvW3Q/HG-02-800x800.jpg",
+        "https://i.ibb.co/Fb0wfS7d/HG-02.jpg"
+      ]
+    },
+    {
+      "id": "HG-03",
+      "name": "HG-03",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "39mm",
+      "capacity": "1000ml",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/GfQGtH6v/HG-03-800x800.jpg",
+        "https://i.ibb.co/4n4BLZgk/HG-03.jpg"
+      ]
+    },
+    {
+      "id": "HG-04",
+      "name": "HG-04",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "42mm",
+      "capacity": "250ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/nN3w1X9v/HG-04-800x800.jpg",
+        "https://i.ibb.co/RTydgz14/HG-04.jpg"
+      ]
+    },
+    {
+      "id": "HG-05",
+      "name": "HG-05",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "42mm",
+      "capacity": "500ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/8LM4Jsjd/HG-05-800x800.jpg",
+        "https://i.ibb.co/1yjMSyX/HG-05.jpg"
+      ]
+    },
+    {
+      "id": "HG-06",
+      "name": "HG-06",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "42mm",
+      "capacity": "1000ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/Xfw9zrx7/HG-06-800x800.jpg",
+        "https://i.ibb.co/GQqxmCbx/HG-06.jpg"
+      ]
+    },
+    {
+      "id": "HG-08",
+      "name": "HG-08",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "50mm",
+      "capacity": "500ml",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/R4k5vVpd/HG-08-800x800.jpg",
+        "https://i.ibb.co/99Z3sc8T/HG-08.jpg"
+      ]
+    },
+    {
+      "id": "HG-09",
+      "name": "HG-09",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "50mm",
+      "capacity": "1000ml",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/v6CMP3Yg/HG-09-800x800.jpg",
+        "https://i.ibb.co/xSfvmMKY/HG-09.jpg"
+      ]
+    },
+    {
+      "id": "HG-05A",
+      "name": "HG-05A",
+      "type": "Can",
+      "price": "Liên hệ",
+      "capDiameter": "42mm",
+      "capacity": "4L",
+      "isBestSelling": true,
+      "photos": [
+        "https://i.ibb.co/XxHdNSwX/HG-05-A-800x800.jpg"
+      ]
+    },
+    {
+      "id": "HG-11",
+      "name": "HG-11",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "36mm",
+      "capacity": "500ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/JjGH9sj9/HG-11-800x800.jpg",
+        "https://i.ibb.co/5WB6xvsw/HG-11.jpg"
+      ]
+    },
+    {
+      "id": "HG-18",
+      "name": "HG-18",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "39mm",
+      "capacity": "1000ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/BDN994n/HG-18-800x800.jpg"
+      ]
+    },
+    {
+      "id": "HG-20",
+      "name": "HG-20",
+      "type": "Hũ",
+      "price": "Liên hệ",
+      "capDiameter": "100mm",
+      "capacity": "500ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/kVT8LF6H/HG-20-800x800.jpg",
+        "https://i.ibb.co/kV34HjpH/HG-20.jpg"
+      ]
+    },
+    {
+      "id": "HG-21",
+      "name": "HG-21",
+      "type": "Hũ",
+      "price": "Liên hệ",
+      "capDiameter": "100mm",
+      "capacity": "1000ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/JFHPvNdD/HG-21-800x800.jpg",
+        "https://i.ibb.co/pBndKn1j/HG-21.jpg"
+      ]
+    },
+    {
+      "id": "HG-22",
+      "name": "HG-22",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "36mm",
+      "capacity": "1000ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/c5xZBCn/HG-22-800x800.jpg"
+      ]
+    },
+    {
+      "id": "HG-23",
+      "name": "HG-23",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "36mm",
+      "capacity": "500ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/5WjHkrQt/HG-23-800x800.jpg",
+        "https://i.ibb.co/C3mBdHH9/HG-23.jpg"
+      ]
+    },
+    {
+      "id": "HG-25",
+      "name": "HG-25",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "48mm",
+      "capacity": "250ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/kVzdb1Vb/HG-25-800x800.jpg",
+        "https://i.ibb.co/99JzRJLT/HG-25.jpg"
+      ]
+    },
+    {
+      "id": "HG-26",
+      "name": "HG-26",
+      "type": "Chai",
+      "price": "Liên hệ",
+      "capDiameter": "48mm",
+      "capacity": "500ml",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/XfKrPFPf/HG-26-800x800.jpg",
+        "https://i.ibb.co/LwsyJfB/HG-26.jpg"
+      ]
+    },
+    {
+      "id": "HG-Thau",
+      "name": "Thau rải phân",
+      "type": "Thau",
+      "price": "Liên hệ",
+      "capDiameter": "480mmm",
+      "capacity": "Không xác định",
+      "isBestSelling": false,
+      "photos": [
+        "https://i.ibb.co/RT9YsTr1/HG-Thau-Eo-800x800.jpg",
+        "https://i.ibb.co/rGKFKfBj/HG-Thau-Eo.jpg"
+      ]
+    }
+  ]
+}
